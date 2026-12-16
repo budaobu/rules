@@ -1,11 +1,11 @@
 // Name: China ASN
 // Type: rule-set
-// Last Updated: 2026-12-09T03:51:13.267021
-// Total ASN: 5292
-// Checksum: 6966448a5b3e9f46
+// Last Updated: 2026-12-16T08:43:03.779880
+// Total ASN: 5296
+// Checksum: d987dcf8e2bebaff
 // Sources: bgp.he.net, whois.ipip.net
-// Changes: +26 -0 (0.49%)
-// Added: 62230, 63658, 131539, 136146, 142103, 146804, 146845, 151243, 152092, 155102...
+// Changes: +4 -0 (0.08%)
+// Added: 38371, 151264, 155000, 217849
 
 IP-ASN,3460,no-resolve
 IP-ASN,4134,no-resolve
@@ -179,6 +179,7 @@ IP-ASN,38358,no-resolve
 IP-ASN,38364,no-resolve
 IP-ASN,38365,no-resolve
 IP-ASN,38367,no-resolve
+IP-ASN,38371,no-resolve
 IP-ASN,38372,no-resolve
 IP-ASN,38375,no-resolve
 IP-ASN,38378,no-resolve
@@ -5013,6 +5014,7 @@ IP-ASN,151247,no-resolve
 IP-ASN,151253,no-resolve
 IP-ASN,151257,no-resolve
 IP-ASN,151263,no-resolve
+IP-ASN,151264,no-resolve
 IP-ASN,151276,no-resolve
 IP-ASN,151277,no-resolve
 IP-ASN,151284,no-resolve
@@ -5117,6 +5119,7 @@ IP-ASN,154185,no-resolve
 IP-ASN,154315,no-resolve
 IP-ASN,154402,no-resolve
 IP-ASN,154648,no-resolve
+IP-ASN,155000,no-resolve
 IP-ASN,155102,no-resolve
 IP-ASN,155103,no-resolve
 IP-ASN,197626,no-resolve
@@ -5269,6 +5272,7 @@ IP-ASN,216100,no-resolve
 IP-ASN,216173,no-resolve
 IP-ASN,216224,no-resolve
 IP-ASN,216299,no-resolve
+IP-ASN,217849,no-resolve
 IP-ASN,217907,no-resolve
 IP-ASN,217946,no-resolve
 IP-ASN,217954,no-resolve
