@@ -1,11 +1,12 @@
 // Name: China ASN
 // Type: rule-set
-// Last Updated: 2026-12-22T23:19:13.274745
-// Total ASN: 5298
-// Checksum: 1945b51574c95691
+// Last Updated: 2026-12-29T23:47:17.537575
+// Total ASN: 5294
+// Checksum: 054daeec86b8f0e1
 // Sources: bgp.he.net, whois.ipip.net
-// Changes: +2 -0 (0.04%)
-// Added: 59072, 63619
+// Changes: +5 -9 (0.26%)
+// Added: 37939, 142282, 217694, 217728, 217748
+// Removed: 136955, 140043, 140648, 141172, 151640, 197817, 214207, 214740, 219397
 
 IP-ASN,3460,no-resolve
 IP-ASN,4134,no-resolve
@@ -158,6 +159,7 @@ IP-ASN,24547,no-resolve
 IP-ASN,24575,no-resolve
 IP-ASN,37936,no-resolve
 IP-ASN,37937,no-resolve
+IP-ASN,37939,no-resolve
 IP-ASN,37942,no-resolve
 IP-ASN,37963,no-resolve
 IP-ASN,37965,no-resolve
@@ -488,7 +490,6 @@ IP-ASN,136535,no-resolve
 IP-ASN,136725,no-resolve
 IP-ASN,136766,no-resolve
 IP-ASN,136769,no-resolve
-IP-ASN,136955,no-resolve
 IP-ASN,136958,no-resolve
 IP-ASN,136959,no-resolve
 IP-ASN,137256,no-resolve
@@ -634,7 +635,6 @@ IP-ASN,139859,no-resolve
 IP-ASN,139874,no-resolve
 IP-ASN,139887,no-resolve
 IP-ASN,139888,no-resolve
-IP-ASN,140043,no-resolve
 IP-ASN,140053,no-resolve
 IP-ASN,140056,no-resolve
 IP-ASN,140061,no-resolve
@@ -766,7 +766,6 @@ IP-ASN,140633,no-resolve
 IP-ASN,140636,no-resolve
 IP-ASN,140638,no-resolve
 IP-ASN,140647,no-resolve
-IP-ASN,140648,no-resolve
 IP-ASN,140649,no-resolve
 IP-ASN,140650,no-resolve
 IP-ASN,140651,no-resolve
@@ -802,7 +801,6 @@ IP-ASN,140979,no-resolve
 IP-ASN,141005,no-resolve
 IP-ASN,141006,no-resolve
 IP-ASN,141025,no-resolve
-IP-ASN,141172,no-resolve
 IP-ASN,141425,no-resolve
 IP-ASN,141429,no-resolve
 IP-ASN,141445,no-resolve
@@ -854,6 +852,7 @@ IP-ASN,142106,no-resolve
 IP-ASN,142111,no-resolve
 IP-ASN,142164,no-resolve
 IP-ASN,142207,no-resolve
+IP-ASN,142282,no-resolve
 IP-ASN,142404,no-resolve
 IP-ASN,142433,no-resolve
 IP-ASN,142438,no-resolve
@@ -5071,7 +5070,6 @@ IP-ASN,151461,no-resolve
 IP-ASN,151462,no-resolve
 IP-ASN,151464,no-resolve
 IP-ASN,151490,no-resolve
-IP-ASN,151640,no-resolve
 IP-ASN,151673,no-resolve
 IP-ASN,151674,no-resolve
 IP-ASN,151785,no-resolve
@@ -5125,7 +5123,6 @@ IP-ASN,155000,no-resolve
 IP-ASN,155102,no-resolve
 IP-ASN,155103,no-resolve
 IP-ASN,197626,no-resolve
-IP-ASN,197817,no-resolve
 IP-ASN,198025,no-resolve
 IP-ASN,198078,no-resolve
 IP-ASN,198135,no-resolve
@@ -5245,13 +5242,11 @@ IP-ASN,213891,no-resolve
 IP-ASN,213903,no-resolve
 IP-ASN,214040,no-resolve
 IP-ASN,214203,no-resolve
-IP-ASN,214207,no-resolve
 IP-ASN,214439,no-resolve
 IP-ASN,214575,no-resolve
 IP-ASN,214610,no-resolve
 IP-ASN,214613,no-resolve
 IP-ASN,214660,no-resolve
-IP-ASN,214740,no-resolve
 IP-ASN,214759,no-resolve
 IP-ASN,214848,no-resolve
 IP-ASN,214871,no-resolve
@@ -5274,6 +5269,9 @@ IP-ASN,216100,no-resolve
 IP-ASN,216173,no-resolve
 IP-ASN,216224,no-resolve
 IP-ASN,216299,no-resolve
+IP-ASN,217694,no-resolve
+IP-ASN,217728,no-resolve
+IP-ASN,217748,no-resolve
 IP-ASN,217849,no-resolve
 IP-ASN,217907,no-resolve
 IP-ASN,217946,no-resolve
@@ -5301,7 +5299,6 @@ IP-ASN,219300,no-resolve
 IP-ASN,219324,no-resolve
 IP-ASN,219332,no-resolve
 IP-ASN,219378,no-resolve
-IP-ASN,219397,no-resolve
 IP-ASN,219480,no-resolve
 IP-ASN,219489,no-resolve
 IP-ASN,219519,no-resolve
